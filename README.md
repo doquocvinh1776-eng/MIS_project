@@ -1,0 +1,23 @@
+# Đồ án: Hệ thống Website Bán hàng VNPH (Mockup)
+Chào mọi người, đây là dự án cuối kỳ môn MIS của mình. Website được xây dựng bằng HTML/CSS và JavaScript thuần, tập trung vào giao diện và quản lý tồn kho cơ bản.
+
+## 1. Hướng dẫn cài đặt và chạy dự án
+Để chạy được web trên máy cá nhân mà không bị lỗi (đặc biệt là lỗi load Header/Footer do dùng hàm `fetch`), các bạn làm theo các bước sau nhé:
+
+1. **Tải code về**: Các bạn có thể clone repository này hoặc tải file ZIP về rồi giải nén ra.
+2. **Mở bằng VS Code**: Dùng phần mềm Visual Studio Code mở thư mục vừa giải nén.
+3. **Cài đặt Live Server**: 
+   - Vào mục Extensions (biểu tượng hình vuông bên trái hoặc bấm `Ctrl + Shift + X`).
+   - Tìm từ khóa "Live Server" của Ritwick Dey và bấm **Install**.
+4. **Chạy web**: 
+   - Sau khi cài xong, các bạn chuột phải vào file `index.html`.
+   - Chọn dòng **"Open with Live Server"**.
+   - Trình duyệt sẽ tự động mở trang web ở địa chỉ `http://127.0.0.1:5500`.
+
+## 2. Biến môi trường (Environment Variables)
+Vì đây là dự án làm hoàn toàn ở phía Client (chạy trên trình duyệt) và dùng `LocalStorage` để lưu dữ liệu tạm thời nên:
+
+- **Dự án không cần biến môi trường**: Bạn không cần tạo file `.env` hay cấu hình API key phức tạp nào cả.
+
+---
+*Lưu ý: Dữ liệu sản phẩm và đơn hàng sẽ được lưu trực tiếp trên trình duyệt của bạn (LocalStorage).*
